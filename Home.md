@@ -12,31 +12,29 @@ WonderBang DJ is an **awesome rails platform** combining the best of [YouTube](h
 
 WonderBang DJ is constantly in development! Try it out now:
 
-### Online in Heroku
-
-```sh
-[(https://wonderbang-dj.herokuapp.com)
-```
+### Online in [Heroku](https://wonderbang-dj.herokuapp.com)
 
 **or**
 
 ### Run it on local server by yourself!
 
-Make sure you have rails ;)
-0. Open a terminal
-1. Clone our repository
+Make sure you have rails ;) 
+
+0. Open a terminal 
+
+1. Clone our repository 
 ```sh
 git clone git@github.com:I-Mircheva/wonderbang-dj.git
 ```
-2. Go into its folder
+2. Go into its folder 
 ```sh
 cd wonderbang-dj
 ```
-3. Run a rails server locally
+3. Run a rails server locally 
 ```sh
 rails s
 ```
-4. Go to your browser and paste
+4. Go to your browser and paste 
 ```sh
 http://localhost:3000/
 ```
