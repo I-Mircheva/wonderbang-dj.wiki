@@ -38,17 +38,22 @@ rails s
 ```sh
 http://localhost:3000/
 ```
-    ## Project Title and Overview
-Our web application allows users to create playlists with video and audio clips from multiple platforms.
-    ## Purpose and Need
+## Project Title and Overview 
+Our web application allows users to create playlists with video and audio clips from multiple platforms. 
+
+## Purpose and Need 
 Have you ever had a thought like "Bang it! Why can't I combine songs into a playlist from more than 1 website"?
-Well, You're welcome! It's already posssible! We are here to make your dream come true!
-    ## Business Divers and Significance
-Our love for music and the constant switching between (mainly) Spotify, YouTube and Soundcloud inspired us to create this awesome app.
-    ## Benefits and Costs
+Well, You're welcome! It's already possible! We are here to make your dream come true! 
+
+## Business Divers and Significance 
+Our love for music and the constant switching between (mainly) Spotify, YouTube and Soundcloud inspired us to create this awesome app. 
+
+## Benefits and Costs 
 Sharing your taste in music with your friends has never been this awesome.
-No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom playlists.
-    ## Implementation Method
+No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom playlists. 
+
+## Implementation Method 
+
 1. Create an account using Google
 2. Click MyPlaylists button
 3. Click Add a playlist and choose it's name
