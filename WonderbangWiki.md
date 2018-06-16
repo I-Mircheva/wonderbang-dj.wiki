@@ -1,5 +1,10 @@
 # WonderBang DJ
-[![FeelIt][awesome-badge]][awesome-link]
+[![npm](https://img.shields.io/npm/v/bulma.svg)][npm-link]
+[![npm](https://img.shields.io/npm/dm/bulma.svg)][npm-link]
+[![Awesome][awesome-badge]][awesome-link]
+[![Join the chat at https://gitter.im/jgthms/bulma](https://badges.gitter.im/jgthms/bulma.svg)](https://gitter.im/jgthms/bulma)
+[![Build Status](https://travis-ci.org/jgthms/bulma.svg?branch=master)](https://travis-ci.org/jgthms/bulma)
+
 
     Section 1. Project Title and Overview
 Our web application allows users to create playlists with video and audio clips from multiple platforms.
