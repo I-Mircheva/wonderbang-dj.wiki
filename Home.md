@@ -144,4 +144,4 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 # Let's RAVE!
 
-<img src="https://pp.userapi.com/c636019/v636019030/97a4/AKhgjleIDY4.jpg" alt="DJ Jerry" style="max-width:100%;" width="600" height="555"></a>
+<img src="https://pp.userapi.com/c636019/v636019030/97a4/AKhgjleIDY4.jpg" alt="DJ Jerry" style="max-width:100%;" width="641" height="480"></a>
