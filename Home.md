@@ -33,21 +33,27 @@ rails s
 http://localhost:3000/
 ```
 ## Project Title and Overview 
-Our web application allows users to create playlists with video and audio clips from multiple platforms. 
+We were inspired for the awesome name by the **Wonderful** ability of music to get under your skin and make your heart **Bang** harder! 
+And as our web application allows users to create playlists with video and audio clips from multiple platforms we proudly call it a **DJ**. 
 
 ## Purpose and Need 
-Have you ever had a thought like "Bang it! Why can't I combine songs into a playlist from more than 1 website"?
+As we love music so much it was a real struggle for us to have to change platforms just so you could listen to certain songs. 
+And haven't you ever had a thought like "Bang it! Why can't I combine songs into a playlist from more than one website?" 
 Well, You're welcome! It's already possible! We are here to make your dream come true! 
 
 ## Business Divers and Significance 
-Our love for music and the constant switching between (mainly) Spotify, YouTube and Soundcloud inspired us to create this awesome app. 
+Our passion for music and the constant switching between (mainly) Spotify, YouTube and Soundcloud inspired us to create this cool app. 
+With our simple user interface we are making it easier then ever to create your own playlist and add songs to it just with one click! 
 
 ## Benefits and Costs 
-Sharing your taste in music with your friends has never been this awesome.
-No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom playlists. 
+(When we add public playlists) 
+Sharing your taste in music with your friends will be more awesome then ever.
+No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom privite playlists.
+And if you upgrade to Pro(Future development) you will also add pubic playlists to share with everyone just by copying a link. 
 
 ## Implementation Method 
-
+See our video or read the following instructions: 
+ 
 1. Create an account using Google
 2. Click MyPlaylists button
 3. Click Add a playlist and choose it's name
