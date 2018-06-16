@@ -1,5 +1,5 @@
 # WonderBang DJ
-
+[![FeelIt][awesome-badge]][awesome-link]
 
     Section 1. Project Title and Overview
 Our web application allows users to create playlists with video and audio clips from multiple platforms.
