@@ -34,10 +34,10 @@ http://localhost:3000/
 ```
 ## Project Title and Overview 
 We were inspired for the awesome name by the **Wonderful** ability of music to get under your skin and make your heart **Bang** harder! 
-And as our web application allows users to create playlists with video and audio clips from multiple platforms we proudly call it a **DJ**. 
+And as our web application allows users to create playlists with video and audio clips from multiple platforms we proudly call it a **DJ**. :headphones: 
 
 ## Purpose and Need 
-As we love music so much it was a real struggle for us to have to change platforms just so you could listen to certain songs. 
+As we :heart: music so much it was a real struggle for us to have to change platforms just so you could listen to certain songs. 
 And haven't you ever had a thought like "Bang it! Why can't I combine songs into a playlist from more than one website?" 
 Well, You're welcome! It's already possible! We are here to make your dream come true! 
 
@@ -45,7 +45,7 @@ Well, You're welcome! It's already possible! We are here to make your dream come
 Our passion for music and the constant switching between (mainly) Spotify, YouTube and Soundcloud inspired us to create this cool app. 
 With our simple user interface we are making it easier then ever to create your own playlist and add songs to it just with one click! 
 
-## Benefits and Costs 
+## Benefits and Costs :money_with_wings: 
 (When we add public playlists) 
 Sharing your taste in music with your friends will be more awesome then ever.
 No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom privite playlists.
@@ -74,9 +74,9 @@ And if you upgrade to Pro(Future development) you will also add pubic playlists 
 
 4. And paste only the song id : 
  
-from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8` 
+Ex.: From `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8` 
  
-5. Enjoy your work! :headphones: 
+5. Enjoy your work! :notes: 
  
 
 ## Built With
