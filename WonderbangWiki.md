@@ -1,6 +1,5 @@
 # WonderBang DJ
-(https://img.shields.io/npm/dm/bulma.svg)
-
+![why](https://img.shields.io/npm/dm/bulma.svg)
 
     Section 1. Project Title and Overview
 Our web application allows users to create playlists with video and audio clips from multiple platforms.
