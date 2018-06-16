@@ -51,107 +51,35 @@ Sharing your taste in music with your friends will be more awesome then ever.
 No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom privite playlists.
 And if you upgrade to Pro(Future development) you will also add pubic playlists to share with everyone just by copying a link. 
 
-## See our video 
+## How to use it? 
+### See our video 
 
 [![Watch the video](https://scontent.fsof2-1.fna.fbcdn.net/v/t1.15752-9/35076716_2252625164762803_8340418174881103872_n.png?_nc_cat=0&oh=becdb791c64b602691632ee1d726e084&oe=5BA5CB36)](http://youtu.be/vt5fpE0bzSY) 
 
  **or**
 
-## Read the following instructions: 
+### Read the following instructions: 
 
-1. Create an account using Google
-2. Click MyPlaylists button
-3. Click Add a playlist and choose it's name
-4. 
-3. Using the chosen video url
-    Section 6. Timeline
-    Section 7. Requirements
-    Section 8. Expected Outcomes
-
-
-## Getting Started
-
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
-
-### Prerequisites
-
-What things you need to install the software and how to install them
-
-```
-Give examples
-```
-
-### Installing
-
-A step by step series of examples that tell you how to get a development env running
-
-Say what the step will be
-
-```
-Give the example
-```
-
-And repeat
-
-```
-until finished
-```
-
-End with an example of getting some data out of the system or using it for a little demo
-
-## Running the tests
-
-Explain how to run the automated tests for this system
-
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-### And coding style tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
-## Deployment
-
-Add additional notes about how to deploy this on a live system
+1. Create an account automatically just by logging in via Google
+2. Click ***MyPlaylists*** button
+3. Click ***Add a playlist*** and choose it's name
+4. Click ***Add a song*** and choose a platform
+3. Then copy the song link the chosen video url
+![how to get song link](https://www.amoyshare.com/asset/article/youtube-song-downloader/image/copy-url.png)
+4.And paste only the song id :
+from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8`
+5.Enjoy your work! :headphones: 
 
 ## Built With
 
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - The web framework used
-* [Maven](https://maven.apache.org/) - Dependency Management
-* [ROME](https://rometools.github.io/rome/) - Used to generate RSS Feeds
-
-## Contributing
-
-Please read [CONTRIBUTING.md](https://gist.github.com/PurpleBooth/b24679402957c63ec426) for details on our code of conduct, and the process for submitting pull requests to us.
-
-## Versioning
-
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/your/project/tags). 
+* [Ruby](https://www.ruby-lang.org/en/) - The dynamic, open source programming language with focus on simplicity and productivity, perfect for our project :gem: 
+* [Rails](https://rubyonrails.org/) - Used to create database-backed web application according to the Model-View-Controller (MVC) pattern :railway_track: 
+* [Bulma](https://bulma.io/) - Used for the minimalistic interface :art: 
 
 ## Authors
 
-* **Billie Thompson** - *Initial work* - [PurpleBooth](https://github.com/PurpleBooth)
-
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
-
-## Acknowledgments
-
-* Hat tip to anyone whose code was used
-* Inspiration
-* etc
+* **Simeon Chakarov** - *Initial work* - [simeonch7](https://github.com/simeonch7) 
+* **Ivona Mircheva** - *Initial work* - [I-Mircheva](https://github.com/I-Mircheva)
 
 # Let's RAVE!
 
