@@ -1,6 +1,45 @@
-# WonderBang DJ
+# [WonderBang DJ](https://wonderbang-dj.herokuapp.com)
+
+WonderBang DJ is an **awesome rails platform** combining the best of [YouTube](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes), [Spotify](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes) and many others in the future.
+
+![why](https://img.shields.io/npm/dm/bulma.svg)
+![why](https://img.shields.io/npm/dm/bulma.svg)
 ![why](https://img.shields.io/npm/dm/bulma.svg)
 
+<a href="https://bulma.io"><img src="https://raw.githubusercontent.com/jgthms/bulma/master/docs/images/bulma-banner.png" alt="Bulma: a Flexbox CSS framework" style="max-width:100%;" width="600" height="315"></a>
+
+## Quick start
+
+WonderBang DJ is constantly in development! Try it out now:
+
+### Online in Heroku
+
+```sh
+[(https://wonderbang-dj.herokuapp.com)
+```
+
+**or**
+
+### Run it on local server by yourself!
+
+Make sure you have rails ;)
+0. Open a terminal
+1. Clone our repository
+```sh
+git clone git@github.com:I-Mircheva/wonderbang-dj.git
+```
+2. Go into its folder
+```sh
+cd wonderbang-dj
+```
+3. Run a rails server locally
+```sh
+rails s
+```
+4. Go to your browser and paste
+```sh
+http://localhost:3000/
+```
     Section 1. Project Title and Overview
 Our web application allows users to create playlists with video and audio clips from multiple platforms.
     Section 2. Purpose and Need
