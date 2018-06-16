@@ -1,6 +1,6 @@
 # [WonderBang DJ](https://wonderbang-dj.herokuapp.com)
 
-WonderBang DJ is an **awesome Rails platform** combining the best of [YouTube](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes), [Spotify](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes) and many others in the future.
+WonderBang DJ is an **awesome [Rails](https://rubyonrails.org) platform** combining the best of [YouTube](https://www.youtube.com), [Spotify](https://open.spotify.com) and many others in the future.
 
 ![why](https://img.shields.io/npm/dm/bulma.svg)
 ![why](https://img.shields.io/npm/dm/bulma.svg)
