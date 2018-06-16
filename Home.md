@@ -60,15 +60,24 @@ And if you upgrade to Pro(Future development) you will also add pubic playlists 
 
 ### Read the following instructions: 
 
-1. Create an account automatically just by logging in via Google
-2. Click ***MyPlaylists*** button
-3. Click ***Add a playlist*** and choose it's name
-4. Click ***Add a song*** and choose a platform
-3. Then copy the song link the chosen video url
-![how to get song link](https://www.amoyshare.com/asset/article/youtube-song-downloader/image/copy-url.png)
-4.And paste only the song id :
-from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8`
+1. Create an account automatically just by logging in via Google 
+ 
+2. Click ***MyPlaylists*** button 
+ 
+3. Click ***Add a playlist*** and choose it's name 
+ 
+4. Click ***Add a song*** and choose a platform 
+ 
+3. Then copy the song link the chosen video url 
+ 
+![how to get song link](https://www.amoyshare.com/asset/article/youtube-song-downloader/image/copy-url.png) 
+
+4.And paste only the song id : 
+ 
+from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8` 
+ 
 5.Enjoy your work! :headphones: 
+ 
 
 ## Built With
 
