@@ -72,11 +72,11 @@ And if you upgrade to Pro(Future development) you will also add pubic playlists 
  
 ![how to get song link](https://www.amoyshare.com/asset/article/youtube-song-downloader/image/copy-url.png) 
 
-4.And paste only the song id : 
+4. And paste only the song id : 
  
 from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8` 
  
-5.Enjoy your work! :headphones: 
+5. Enjoy your work! :headphones: 
  
 
 ## Built With
@@ -87,8 +87,9 @@ from `https://youtu.be/Udax_YlqMF8` paste only `Udax_YlqMF8`
 
 ## Authors
 
-* **Simeon Chakarov** - *Initial work* - [simeonch7](https://github.com/simeonch7) 
-* **Ivona Mircheva** - *Initial work* - [I-Mircheva](https://github.com/I-Mircheva)
+* **Simeon Chakarov** - [simeonch7](https://github.com/simeonch7) 
+** & **
+* **Ivona Mircheva** - [I-Mircheva](https://github.com/I-Mircheva)
 
 # Let's RAVE!
 
