@@ -1,6 +1,6 @@
 # [WonderBang DJ](https://wonderbang-dj.herokuapp.com)
 
-WonderBang DJ is an **awesome rails platform** combining the best of [YouTube](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes), [Spotify](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes) and many others in the future.
+WonderBang DJ is an **awesome Rails platform** combining the best of [YouTube](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes), [Spotify](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Using_CSS_flexible_boxes) and many others in the future.
 
 ![why](https://img.shields.io/npm/dm/bulma.svg)
 ![why](https://img.shields.io/npm/dm/bulma.svg)
@@ -18,9 +18,7 @@ WonderBang DJ is constantly in development! Try it out now:
 
 ### Run it on local server by yourself!
 
-Make sure you have rails ;) 
-
-0. Open a terminal 
+0. Open a terminal and make sure you have Rails ;) 
 
 1. Clone our repository 
 ```sh
@@ -30,7 +28,7 @@ git clone git@github.com:I-Mircheva/wonderbang-dj.git
 ```sh
 cd wonderbang-dj
 ```
-3. Run a rails server locally 
+3. Run a Rails server locally 
 ```sh
 rails s
 ```
