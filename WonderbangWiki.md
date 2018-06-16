@@ -1,5 +1,5 @@
 # WonderBang DJ
-[!(https://img.shields.io/npm/dm/bulma.svg)
+(https://img.shields.io/npm/dm/bulma.svg)
 
 
     Section 1. Project Title and Overview
