@@ -1,6 +1,4 @@
-# [WonderBang DJ](https://wonderbang-dj.herokuapp.com)
-
-***
+# [WonderBang DJ](https://wonderbang-dj.herokuapp.com) 
 
 WonderBang DJ is an **awesome [Rails](https://rubyonrails.org) platform** combining the best of [YouTube](https://www.youtube.com), [Spotify](https://open.spotify.com) and many others in the future.
 
@@ -53,9 +51,14 @@ Sharing your taste in music with your friends will be more awesome then ever.
 No need to struggle with a single platform anymore. Create a free account and you will be able to create countless custom privite playlists.
 And if you upgrade to Pro(Future development) you will also add pubic playlists to share with everyone just by copying a link. 
 
-## Implementation Method 
-See our video or read the following instructions: 
- 
+## See our video 
+
+[![Watch the video](https://scontent.fsof2-1.fna.fbcdn.net/v/t1.15752-9/35076716_2252625164762803_8340418174881103872_n.png?_nc_cat=0&oh=becdb791c64b602691632ee1d726e084&oe=5BA5CB36)](http://youtu.be/vt5fpE0bzSY) 
+
+ **or**
+
+## Read the following instructions: 
+
 1. Create an account using Google
 2. Click MyPlaylists button
 3. Click Add a playlist and choose it's name
