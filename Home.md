@@ -142,3 +142,4 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 * Inspiration
 * etc
 
+![DJ Jerry](https://pp.userapi.com/c636019/v636019030/97a4/AKhgjleIDY4.jpg)
