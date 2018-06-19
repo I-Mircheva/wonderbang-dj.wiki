@@ -1,4 +1,4 @@
-# [WonderBang DJ](https://wonderbang-dj.herokuapp.com) 
+# [WonderBang DJ](https://wonderbang-dj.herokuapp.com)  
 
 WonderBangDJ is an **awesome [Rails](https://rubyonrails.org) platform** currently combining the best of [YouTube](https://www.youtube.com) and [Spotify](https://open.spotify.com), but other platforms will be added soon.
 
